@@ -1,0 +1,1 @@
+console.log('Yantrakriti Premium Website Loaded');
